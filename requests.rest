@@ -1,0 +1,29 @@
+GET http://localhost:3000/posts
+Authorization: Bearer yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiSHVzZXlpbiIsImlhdCI6MTc4Mzk0MDA4OCwiZXhwIjoxNzgzOTQwMTE4fQ.wMAGmtnoTEl8FBC1Yc4aOBph-BJrliNwG8UV4To01BI
+
+###
+
+DELETE http://localhost:4000/logout
+
+Content-Type: application/json
+
+{
+   "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiSHVzZXlpbiIsImlhdCI6MTc4Mzk0MDMyOH0.Hs4oePF8nGKTGjbT2HozmvwhxAHMEdEI3zfa2lEa7UA"
+}
+###
+
+POST http://localhost:4000/token
+Content-Type: application/json
+
+{
+   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiSHVzZXlpbiIsImlhdCI6MTc4Mzk0MDMyOH0.Hs4oePF8nGKTGjbT2HozmvwhxAHMEdEI3zfa2lEa7UA"
+}
+
+###
+
+POST http://localhost:4000/login
+Content-Type: application/json
+
+{
+   "username": "Huseyin"
+}
